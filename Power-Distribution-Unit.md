@@ -23,6 +23,7 @@ It's actually quite simple. There's really nothing too special about this design
 * Make sure that linear regulators have heatsinks and use silicon grease to make sure that there is good thermal contact between the regulator and the heatsink. The regulators are mounted on the solder side.
 * The 24 position socket and the 2x 4 position sockets are mounted on the solder side.
 * It is easier to get the LEDs lengths correct if you use the front cover as a guide.
+* Some of the mounting screws have to be cut to length. I suggest using a [wire stripper](http://www.homedepot.com/p/8-in-Wire-Stripper-and-Cutter-and-Crimper-84-199/203860092) that has holes where you screw it into to be cut.
 
 ## Heat
 
