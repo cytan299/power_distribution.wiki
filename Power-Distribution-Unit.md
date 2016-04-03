@@ -13,3 +13,17 @@ My box gives the following voltages:
 * One 15 V outlet. I used this to power my LX200 classic. 
 
 Note: Although the front panel says that the voltage should be 18V, sources on the [web](http://www.skymtn.com/mapug-astronomy/MAPUG/Battery1.htm#anchor318436) recommend that a lower voltage be used to power it. Therefore I have reduced the voltage from 18V to 15V. Note: I was really shocked to measure >20V coming out from the Meade power supply for my LX200!
+
+## Building the Unit
+
+It's actually quite simple. There's really nothing too special about this design and so building it just takes the usual care, i.e. components inserted in the correct places etc. However, some of my cautions are listed below:
+
+* Ring out the traces! I found one bad board with a short to ground from the same batch of pcbs.
+* Solder in the lowest components first, like resistors and capacitors. Once the sockets are soldered on, it makes it a lot more difficult to solder these components flush to the pcb.
+* Make sure that linear regulators have heatsinks and use silicon grease to make sure that there is good thermal contact between the regulator and the heatsink. The regulators are mounted on the solder side.
+* The 24 position socket and the 2x 4 position sockets are mounted on the solder side.
+* It is easier to get the LEDs lengths correct if you use the front cover as a guide.
+
+## Heat
+
+One caution is that the 15V linear regulator does get quite hot! This is because of the stepping down from 19.5V to 15V requires a drop of 4.5V and the current required to power the LX200 is around 500mA (max). This gives means that the 15V regular can dissipate more than 2W! Therefore, it is imperative to have good heat sinking here. Good cooling is essential to prevent the regulator from thermally shutting down. This is one reason why I designed the box to have very good ventilation.
