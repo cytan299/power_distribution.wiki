@@ -2,7 +2,7 @@
 
 I got really sick and tired of plugging in five different wall-warts to power the equipment needed for my astrophotography setup and thus I decided to consolidate all my power supply needs into one unit.
 
-The power distribution unit takes the output of a 240W slim line external power supply that spits out 19.5V to power a high efficiency 160W ATX power supply built into a home made box.
+The power distribution unit takes the output of a [240W slim line external power supply](http://www.amazon.com/Original-PA-9E-Replacement-adapter-Notebook/dp/B00AVMYMUG?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o02_s00) that spits out 19.5V to power a high efficiency [HDPLEX 160W ATX power supply](http://www.amazon.com/HDPLEX-DC-ATX-Power-Supply-16V-24V/dp/B00KVWHUXW?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o03_s00) built into a home made box.
 
 The ATX supply gives me the usual 5V and 12V. The 9V linearly converted from the 12V. And the 15V required to drive my LX200 comes from linearly converting 19.5V input.
 
