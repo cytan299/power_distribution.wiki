@@ -28,3 +28,15 @@ It's actually quite simple. There's really nothing too special about this design
 ## Heat
 
 One caution is that the 15V linear regulator does get quite hot! This is because of the stepping down from 19.5V to 15V requires a drop of 4.5V and the current required to power the LX200 is around 500mA (max). This gives means that the 15V regular can dissipate more than 2W! Therefore, it is imperative to have good heat sinking here. Good cooling is essential to prevent the regulator from thermally shutting down. This is one reason why I designed the box to have very good ventilation.
+
+# Copyright
+All the software, documentation, hardware that I have written is
+copyright 2015 C.Y. Tan.
+
+All software is released under GPLv3
+
+All documentation is released under Creative Commons
+Attribution-ShareAlike 3.0 Unported License or GNU Free
+Documentation License, Version 1.3
+
+All hardware is released under CERN Hardware Open License v1.2
