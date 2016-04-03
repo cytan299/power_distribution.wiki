@@ -31,7 +31,7 @@ One caution is that the 15V linear regulator does get quite hot! This is because
 
 # Copyright
 All the software, documentation, hardware that I have written is
-copyright 2015 C.Y. Tan.
+copyright 2016 C.Y. Tan.
 
 All software is released under GPLv3
 
